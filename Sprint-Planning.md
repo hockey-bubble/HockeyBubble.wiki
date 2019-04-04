@@ -7,4 +7,4 @@
 6. As a parent, I want censorship so that children are safe.
 
 # Burndown Chart
-https://i.postimg.cc/DfHm5DMv/Screen-Shot-2019-04-04-at-3-25-20-PM.png 
+![](https://i.postimg.cc/DfHm5DMv/Screen-Shot-2019-04-04-at-3-25-20-PM.png)
