@@ -13,5 +13,5 @@ The development team aims to complete the two first user stories within this fir
 6. As a parent, I want censorship so that children are safe.
 7. As a web developer, I want images to make to better organize the page visually. (Finished)
 
-#Burndown Chart after scrum 1
+# Burndown Chart after scrum 1
 ![](https://i.postimg.cc/HkyYZJnB/Screen-Shot-2019-04-08-at-9-45-23-AM.png)
