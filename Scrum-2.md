@@ -10,3 +10,5 @@
 5. As a programmer, I want a functioning javascript so that my website is cool.
 6. As a parent, I want censorship so that children are safe.
 7. As a web developer, I want images to make to better organize the page visually. (Finished)
+# Burndown Chart
+![](https://i.postimg.cc/tC5qsdRM/Screen-Shot-2019-04-10-at-1-46-00-PM.png)
