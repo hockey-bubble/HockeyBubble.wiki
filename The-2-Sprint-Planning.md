@@ -4,6 +4,6 @@
 3. As a Parent, I want censorship so that my child is not scarred.
 4. As a user, I want likes, so I can be aware of what's trending.
 5. As a user, I want an individual chat for each page, so that I can discuss my team in its proper place
-6. 
+6. As the designer, I want the time for posts to look better, so that it shows less data
 # Burndown Chart
 ![](https://i.postimg.cc/KcKs9Vfj/Screen-Shot-2019-05-02-at-9-48-52-AM.png)
