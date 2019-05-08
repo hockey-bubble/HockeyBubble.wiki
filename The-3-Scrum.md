@@ -10,4 +10,4 @@
 5. As a user, I want an individual chat for each page, so that I can discuss my team in its proper place
 6. As the designer, I want the time so posts to look better
 # Burndown Chart 
-![](https://i.postimg.cc/SRj5W51R/Screen-Shot-2019-05-08-at-11-35-39-AM.png) 
+![](https://i.postimg.cc/sxzhZQjg/Screen-Shot-2019-05-08-at-12-07-33-PM.png) 
